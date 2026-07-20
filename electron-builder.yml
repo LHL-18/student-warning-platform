@@ -1,0 +1,16 @@
+appId: com.academic.student-warning
+productName: 学业预警帮扶平台
+directories:
+  output: dist
+  buildResources: assets
+files:
+  - "**/*"
+  - "!node_modules/**/*"
+electronDist: node_modules/electron/dist
+win:
+  target:
+    - target: dir
+      arch: [x64]
+  sign: null
+asar: true
+npmRebuild: false

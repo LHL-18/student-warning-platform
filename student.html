@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="height:100%;">
+<head><meta charset="UTF-8"><title>学业预警帮扶平台 - 学生端</title><link rel="stylesheet" href="style.css"></head>
+<body style="height:100vh;overflow:hidden;">
+  <header class="topbar">
+    <div class="topbar-brand"><span class="topbar-title">学业预警帮扶平台</span></div>
+    <nav class="topbar-nav">
+      <a class="nav-item active" data-nav="profile">学业画像</a>
+      <a class="nav-item" data-nav="plan">学习计划</a>
+      <a class="nav-item" data-nav="notice">消息通知</a>
+      <a class="nav-item" data-nav="appeal">困难申报</a>
+    </nav>
+    <div class="topbar-right"><span style="font-size:12px;opacity:0.8;">学生端</span><a href="index.html" style="color:#fff;font-size:11px;text-decoration:none;opacity:0.7;margin-left:8px;">切换教师端</a></div>
+  </header>
+  <main class="main-content">
+    <div id="multiModalBar" class="multi-modal-bar">
+      <div class="multi-modal-toggle" id="multiModalToggle">AI 多模态 ▼</div>
+      <div class="multi-modal-content" id="multiModalContent">
+        <div class="multi-modal-cards">
+          <div class="mm-card"><span class="mm-icon">&#128247;</span><span class="mm-label">OCR 拍照识别</span><button class="btn btn-sm btn-outline" id="btnOcrDemo">模拟识别</button><div id="ocrProgress" style="display:none;height:3px;background:#e8eaed;border-radius:2px;margin-top:4px;width:100%;"><div id="ocrProgressFill" style="height:100%;width:0%;background:#1a73e8;border-radius:2px;"></div></div><div id="ocrResult" class="mm-result"></div></div>
+          <div class="mm-card"><span class="mm-icon">&#128214;</span><span class="mm-label">错题拍照答疑</span><button class="btn btn-sm btn-outline" id="btnQaDemo">模拟解答</button><div id="qaProgress" style="display:none;height:3px;background:#e8eaed;border-radius:2px;margin-top:4px;width:100%;"><div id="qaProgressFill" style="height:100%;width:0%;background:#9334e6;border-radius:2px;"></div></div><div id="qaResult" class="mm-result"></div></div>
+        </div>
+      </div>
+    </div>
+    <aside class="sidebar" style="width:220px;min-width:220px;"><div id="studentSidebar"></div></aside>
+    <section class="content-area">
+      <div id="tabProfile" class="tab-panel active" style="padding:16px 20px;display:block;"></div>
+      <div id="tabPlan" class="tab-panel" style="display:none;"></div>
+      <div id="tabNotice" class="tab-panel" style="display:none;"></div>
+      <div id="tabAppeal" class="tab-panel" style="display:none;"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast" style="display:none;"></div>
+  <script src="echarts.min.js"></script><script src="knowledge.js"></script><script src="student.js"></script>
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "name": "student-warning-app",
+  "version": "1.0.0",
+  "description": "学业预警帮扶平台 — 对接金蝶AI苍穹学情分析任务流",
+  "main": "main.js",
+  "author": "Academic Support Team",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win"
+  },
+  "dependencies": {
+    "electron-log": "^5.1.0",
+    "electron-store": "^8.2.0",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "asar": "^3.2.0",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.0"
+  }
+}
